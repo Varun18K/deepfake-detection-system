@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.keras
+*.h5
+*.ckpt
+*.zip
+*.mp3
+*.wav
+*.flac
+.DS_Store
